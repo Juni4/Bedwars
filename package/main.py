@@ -1,10 +1,21 @@
-from packager import package, setVersion
+from packager import Datapack
 
-versions = ["1.21.6","1.21.11"]
+versions = [("1.21.6", "1.21.10"),("1.21.11", "26.3")]
+bedwars = Datapack()
+bedwars.setSrcDir("Bedwars/")
+bedwars.setDescription("Bedwars in Vanilla Minecraft by JuNi & DM8AT")
 
-for v in versions:
-    setVersion(v)
+extras = Datapack()
+extras.setSrcDir("Bedwars_Extras/")
+extras.setDescription("Additions to the bedwars datapack by JuNi & DM8AT")
+
+for v_min, v_max in versions:
+    # Bedwars main pack
+    bedwars.setCompileVersion(v_min)
+    bedwars.setPackVersion(v_min, v_max)
+    bedwars.setOutFile('Bedwars_'+v_min+'.zip')
+    bedwars.package()
     # package the main datapack
-    package('Bedwars/', 'Bedwars_'+v+'.zip')
+    #package('Bedwars/', 'Bedwars_'+v+'.zip')
     # package the extras
-    package('Bedwars_Extras/', 'Bedwars_Extras_'+v+'.zip')
+    #package('Bedwars_Extras/', 'Bedwars_Extras_'+v+'.zip')
