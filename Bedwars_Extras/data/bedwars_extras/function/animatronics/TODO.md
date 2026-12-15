@@ -15,3 +15,4 @@
 - [x] give a grace period at game start
 - [ ] foxy glowing eyes
 - [ ] glowing eyes don't fall with animatronics
+- [ ] foxy bedbreaking does not properly work

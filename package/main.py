@@ -15,7 +15,9 @@ for v_min, v_max in versions:
     bedwars.setPackVersion(v_min, v_max)
     bedwars.setOutFile('Bedwars_'+v_min+'.zip')
     bedwars.package()
-    # package the main datapack
-    #package('Bedwars/', 'Bedwars_'+v+'.zip')
-    # package the extras
-    #package('Bedwars_Extras/', 'Bedwars_Extras_'+v+'.zip')
+    
+    # extras pack
+    extras.setCompileVersion(v_min)
+    extras.setPackVersion(v_min, v_max)
+    extras.setOutFile('Bedwars_Extras_'+v_min+'.zip')
+    extras.package()
