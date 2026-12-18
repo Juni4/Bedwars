@@ -22,7 +22,7 @@ Bedwars in Vanilla Minecraft for version 1.21.6 and up.
 
 ## Compatability
 
-This datapack has been tested mainly on 1.21.6, as that is the developement version. Other versions may not have been tested at all.
+This datapack has been tested mainly on 1.21.6, as that is the developement version. Other versions may not have been tested at all. Older versions do not work at all, but newer versions should work just as well.
 
 All major java server software should work, and even geysermc works (allthough things get janky). However, Pumpkinmc's datapack implementation is not far enough to support this datapack, and this likely goes for any other non-java based server implementations.
 
