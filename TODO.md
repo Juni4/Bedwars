@@ -58,7 +58,9 @@
 - [x] Bed destoyed appears multiple times (multiple beds on planetoid)
 - [x] Statistics
 - [x] Shapes map has no bedrock under player spawn
-- [ ] Fix foxys eyes
+- [ ] extras: animatronics todo
+- [ ] extras: make wings on pizzaria map show color of the team
+
 
 # ToDo (Bonus)
 
@@ -68,7 +70,7 @@
 - [x] rotary item shop api
 - [x] regular item shop api
 - [ ] team upgrade api
-- [ ] make pickaxes, axes, shears permanent
+- [ ] make pickaxes, axes, shears (semi) permanent
 - [ ] make most items not drop, like tools, armor, etc
 - [1] add traps
 - [x] have between 2 and 5 maps total
@@ -81,7 +83,7 @@
 
 # IDEAS
 
-
+## Items
 - item that freezes projectiles
 - block zapper
 - (for traps) magic milk
@@ -97,14 +99,25 @@
 - bed mover. moves a bed up to 5 blocks. might have to be anounced globally and only be usable once per team.
 - explosive sheep
 
+## Maps
+- Winter themed map (with mountains and valleys and a bunch of custom trees to make me suffer)
+- Spring themed map
+- Summer themed map
+- A fall themed map
+- Pride map
+- The oasis map I am actually working on already
+- A spooky halloweeny map
+
+## General game behavoir
 - sudden death
 - disable the locator bar
 - show your teamates position on the locator bar
-- map specific bed blocks?
-- countdown when starting the game
+- map specific bed blocks? (like a cake instead of a bed or something like that...)
 
+## Code specifics
 - seperate the default content from the game itself
 - documentation of apis
 
+## Stuff that is unlikely to be done
 - make the team chest locked (i don't know if it is possible)
 - dialogs instead of villagers for shops

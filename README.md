@@ -20,10 +20,12 @@ Bedwars in Vanilla Minecraft for version 1.21.6 and up.
 10. Once the game is over, all of you will be teleported back to the start paltform. You can't start the game while the reset is in progress. Wait until it is done and press the start button to start the game again.
 
 
-## Bedrock Edition
+## Compatability
 
-The only way to play with this datapack on Bedrock is to host a server with a plugin like [Geyser](https://geysermc.org/) that allows Bedrock players to join a Java server.
-Playing on bedrock edition will cause some items to not appear correctly as item components are not available on bedrock edition. The items however, will still function like they normally would.
+This datapack has been tested mainly on 1.21.6, as that is the developement version. Other versions may not have been tested at all.
+
+All major java server software should work, and even geysermc works (allthough things get janky). However, Pumpkinmc's datapack implementation is not far enough to support this datapack, and this likely goes for any other non-java based server implementations.
+
 
 # Custom Content
 There will be information on this topic soon™.

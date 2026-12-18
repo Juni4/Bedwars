@@ -63,3 +63,6 @@ fill -49 6 1 -49 1 11 minecraft:bedrock
 
 # setup movement
 function bedwars_extras:maps/a_pizza/movement/setup
+
+# info message about rush prevention
+tellraw @a {"text":"Phone guy: ...erm, Hello? hello?. Uh I wanted to record a message for you to help you get settled in on your first night... I know it can be overwhelming, but I'm here to tell you there is nothing to worry about. Uh, though you might want to stay in your office for a bit, the animatronics kinda act a bit quirky, especially before midnight. After that I still would uhm strongly recommend you staying quiet, *whispers* I think they can here you... *inaudible* - I'll chat with you tomorrow. Alright, good night."}
