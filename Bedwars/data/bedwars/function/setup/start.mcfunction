@@ -3,9 +3,13 @@ function bedwars:setup/spawn_platform_clear
 clear @a
 function bedwars:setup/enderchest
 function bedwars:setup/reset_attributes
+function bedwars:setup/reset_tags
 scoreboard players set event data 0
 function bedwars:maps/load
 function bedwars:game/teams_setup
+
+# put spectators into spectator mode
+gamemode spectator @a[scores={is_spectating=1..}]
 
 # clear deaths that happened between rounds
 scoreboard players set @a deaths 0
@@ -14,10 +18,10 @@ scoreboard players set @a deaths 0
 function bedwars:shop/rotary_items
 
 # give everyone their armor
-tag @a add equipp
+tag @a[scores={is_spectating=..0}] add equipp
 
 # give everyone the ingame tag
-tag @a add ingame
+tag @a[scores={is_spectating=..0}] add ingame
 
 # increment games played
 scoreboard players add @a[tag=ingame] statistic_played_games 1
@@ -36,3 +40,6 @@ scoreboard players set is_running data 1
 
 # enable reset
 scoreboard players enable @a reset
+
+# disable spectating
+scoreboard players reset @a spectate

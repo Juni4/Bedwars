@@ -19,4 +19,4 @@ execute if score #rand animatronics_data matches ..50 as @e[tag=chica] at @s run
 # foxy
 execute store result score #rand animatronics_data run random value 0..100
 execute if score #rand animatronics_data matches ..10 as @e[tag=foxy] at @s run function bedwars_extras:animatronics/foxy_movement
-execute if score #rand animatronics_data matches ..50 as @e[tag=foxy] at @s run function bedwars_extras:animatronics/movement_extras
+execute if score #rand animatronics_data matches ..10 as @e[tag=foxy] at @s run function bedwars_extras:animatronics/movement_extras

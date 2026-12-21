@@ -1,6 +1,7 @@
 # hunt part
 execute if entity @s[tag=hunt] unless entity @e[type=marker, tag=animatronic_path_node_foxy_hunt_end, distance=...5] run tp @s ^ ^ ^.5
-execute if entity @s[tag=hunt] if entity @e[type=marker, tag=animatronic_path_node_foxy_hunt_door, distance=..5, sort=nearest, limit=1] at @e[type=marker, tag=animatronic_path_node_foxy_hunt_door, distance=..5, sort=nearest, limit=1] run tp @s ~ ~ ~ facing entity @e[tag=bed, sort=nearest, limit=1]
+ # teleport to door
+execute if entity @s[tag=hunt] if entity @e[type=marker, tag=animatronic_path_node_foxy_hunt_door, distance=..5, sort=nearest, limit=1] at @e[type=marker, tag=animatronic_path_node_foxy_hunt_door, distance=..5, sort=nearest, limit=1] run tp @s ~ ~ ~ facing entity @e[tag=bed, sort=nearest, limit=1, distance=..15]
 execute if entity @s[tag=hunt] if entity @e[type=marker, tag=animatronic_path_node_foxy_hunt_door, distance=..5, sort=nearest, limit=1] unless entity @e[tag=bed, sort=nearest, limit=1, distance=..10] at @e[type=marker, tag=animatronic_path_node_foxy_hunt_door, distance=..5, sort=nearest, limit=1] run tp @s ~ ~ ~ ~-45 ~
 execute if entity @s[tag=hunt] if entity @e[type=marker, tag=animatronic_path_node_foxy_hunt_door, distance=..1] run data modify entity @s Pose set value \
     {Body:[12.0f,22.0f,0.0f],Head:[20.0f,-2.0f,37.0f],LeftArm:[-49.0f,-3.0f,-10.0f],LeftLeg:[1.0f,0.0f,0.0f],RightArm:[32.0f,17.0f,13.0f],RightLeg:[23.0f,0.0f,0.0f]}
@@ -56,7 +57,7 @@ execute if score foxy_hunt_reset animatronics_data matches 39 run function bedwa
 # break the bed
 execute if score foxy_hunt_reset animatronics_data matches 39 store result score foxy_bed_los_req animatronics_data run fill ^ ^15 ^1 ^ ^15 ^4 white_wool
 execute if score foxy_hunt_reset animatronics_data matches 39 run fill ^ ^15 ^1 ^ ^15 ^4 air
-execute if score foxy_hunt_reset animatronics_data matches 39 store result score foxy_bed_los animatronics_data run fill ^ ^ ^1 ^ ^ ^4 barrier replace air
+execute if score foxy_hunt_reset animatronics_data matches 39 store result score foxy_bed_los animatronics_data run fill ^ ^ ^1 ^ ^ ^4 barrier replace #bedwars_extras:animatronic_hunt_breakable destroy
 execute if score foxy_hunt_reset animatronics_data matches 39 run fill ^ ^ ^1 ^ ^ ^4 air replace barrier
 execute if score foxy_hunt_reset animatronics_data matches 39 if score foxy_bed_los animatronics_data = foxy_bed_los_req animatronics_data as @e[tag=bed, sort=nearest, limit=1, distance=..10] run function bedwars_extras:animatronics/foxy_destroy_bed
 # reset

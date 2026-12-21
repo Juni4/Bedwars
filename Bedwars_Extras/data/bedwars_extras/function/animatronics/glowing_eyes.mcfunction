@@ -1,4 +1,4 @@
-kill @e[tag=glowing_eyes, limit=1, sort=nearest, distance=..1.5]
+kill @e[tag=glowing_eyes, limit=1, sort=nearest, distance=..1]
 # freddy, bonny, chica
 execute if entity @s[tag=!foxy] run summon text_display ~ ~1.43775 ~ {\
     Glowing:1b,\

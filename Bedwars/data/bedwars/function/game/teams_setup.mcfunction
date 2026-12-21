@@ -1,7 +1,8 @@
 team leave @a
-tag @a add sorting_none
-tag @a add spawn
-tag @a add has_bed
+execute as @a unless score @s is_spectating matches 1 run scoreboard players set @s is_spectating 0
+tag @a[scores={is_spectating=..0}] add sorting_none
+tag @a[scores={is_spectating=..0}] add spawn
+tag @a[scores={is_spectating=..0}] add has_bed
 # calculate amount of people for each team
 function bedwars:setup/playercount
 scoreboard players operation playercount data /= teams data

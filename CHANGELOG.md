@@ -71,3 +71,7 @@ baseic game functionallity with one map, most items from the item shop, some upg
 - [EXTRAS] no more movement debug messages on pizzaria map
 - stopped shops from flying away
 - fixed multiple beds on planetoid
+
+## Release v1.2.3 (soon)
+- added spectator (toggled with `/trigger spectate`)
+- [EXTRAS] improved foxys bed breaking

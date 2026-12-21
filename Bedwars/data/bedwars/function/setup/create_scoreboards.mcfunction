@@ -21,9 +21,13 @@ scoreboard objectives add left_game minecraft.custom:minecraft.leave_game
 scoreboard objectives add health health Health
 scoreboard objectives setdisplay below_name health
 
+# spectating value
+scoreboard objectives add is_spectating dummy
+
 # triggers
 scoreboard objectives add start trigger
 scoreboard objectives add reset trigger
+scoreboard objectives add spectate trigger
 
 
 # statistics

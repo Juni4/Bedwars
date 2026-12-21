@@ -117,6 +117,7 @@
 ## Code specifics
 - seperate the default content from the game itself
 - documentation of apis
+- a thing, sortof like CMake, but for datapacks (with a datapacklists.txt, or something like that)
 
 ## Stuff that is unlikely to be done
 - make the team chest locked (i don't know if it is possible)

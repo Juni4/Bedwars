@@ -1,0 +1,1 @@
+title @a[scores={is_spectating=1..}] actionbar {"text":"you are spectating","color":"gray"}
