@@ -5,6 +5,7 @@ execute if score foxy_hunt animatronics_data matches 1 run return fail
 execute if entity @s[tag=hunt] run return run scoreboard players set foxy_hunt animatronics_data 1
 
 # pose
+kill @e[tag=glowing_eyes, distance=..1.5]
 function bedwars_extras:animatronics/assign_pose
 tp @s ~ ~ ~ facing entity @p[gamemode=!spectator, gamemode=!creative]
 function bedwars_extras:animatronics/movement_extras
@@ -16,3 +17,4 @@ execute if entity @e[type=marker, tag=animatronic_path_node_stage_foxy, distance
 # the hunt
 tag @s add hunt
 execute at @e[tag=animatronic_path_node_foxy_hunt_start, sort=nearest, limit=1] run tp @s ~ ~ ~ facing entity @e[tag=animatronic_path_node_foxy_hunt_end, sort=nearest, limit=1]
+function bedwars_extras:animatronics/glowing_eyes

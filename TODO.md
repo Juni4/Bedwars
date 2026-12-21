@@ -78,7 +78,7 @@
 - [ ] a bit of balancing at the end
 - [ ] balance healpool
 - ~~[ ] make blast resistance changes~~ (impossible)
-- [ ] ability to not partake in a match at all and spectate from the beginning
+- [x] ability to not partake in a match at all and spectate from the beginning
 
 
 # IDEAS

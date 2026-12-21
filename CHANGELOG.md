@@ -75,3 +75,4 @@ baseic game functionallity with one map, most items from the item shop, some upg
 ## Release v1.2.3 (soon)
 - added spectator (toggled with `/trigger spectate`)
 - [EXTRAS] improved foxys bed breaking
+- [EXTRAS] made foxy have glowing eyes
