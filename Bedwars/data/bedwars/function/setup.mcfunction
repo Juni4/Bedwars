@@ -15,6 +15,7 @@ scoreboard players set tps data 20
 scoreboard players set respawn_time data 120
 scoreboard players set random_map data 1
 scoreboard players set start_in data 0
+scoreboard players set 10 data 10
 
 # call reset hooks
 function #bedwars:on_setup

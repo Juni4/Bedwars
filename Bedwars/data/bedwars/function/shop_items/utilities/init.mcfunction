@@ -31,7 +31,7 @@ function bedwars:shop_items/api/register_all_teams {item:{maxUses:9999999,xp:0,b
 function bedwars:shop_items/api/register_all_teams {item:{maxUses:9999999,xp:0,buy:{id:"minecraft:gold_ingot",count:3},sell:{id:"minecraft:water_bucket",count:1}}}
 # sponge (anti water bucket)
 function bedwars:shop_items/api/register_all_teams {item:{maxUses:9999999,xp:0,buy:{id:"minecraft:gold_ingot",count:3},\
-    sell:{ id:"minecraft:bat_spawn_egg", count:1, components:{\
+    sell: { id:"minecraft:bat_spawn_egg", count:1, components:{\
         "minecraft:entity_data":{\
             id:"minecraft:marker",Tags:["sponge"]},\
             "minecraft:item_model":"minecraft:sponge",\
@@ -39,6 +39,14 @@ function bedwars:shop_items/api/register_all_teams {item:{maxUses:9999999,xp:0,b
             "minecraft:lore":[{"italic":false,"text":"Water be gone!"}]\
     }}}}
 
-# popup tower, 
+# popup tower,
 function bedwars:shop_items/api/register_team_specific {function:"bedwars:shop_items/utilities/add"}
 scoreboard players set enable_popup_teleport data 1
+
+# magic milk
+function bedwars:shop_items/api/register_all_teams {item:{maxUses:9999999,xp:0,buy:{id:"minecraft:gold_ingot",count:3},\
+    sell: { id:"minecraft:milk_bucket", count:1, components:{\
+        item_name:{"italic":false,"text":"Magic Milk"},\
+        lore:["Prevents you from activating traps, lasts 90 seconds"]\
+    }}}}
+

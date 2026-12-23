@@ -1,3 +1,5 @@
+execute if entity @s[tag=hunt] unless entity @e[type=marker, tag=animatronic_path_node_foxy_hunt_end, distance=...5] positioned ^ ^ ^-1.5 run kill @e[tag=glowing_eyes, distance=..1.5]
+execute if entity @s[tag=hunt] unless entity @e[type=marker, tag=animatronic_path_node_foxy_hunt_end, distance=...5] positioned ^ ^ ^-.75 run function bedwars_extras:animatronics/glowing_eyes
 # hunt part
 execute if entity @s[tag=hunt] unless entity @e[type=marker, tag=animatronic_path_node_foxy_hunt_end, distance=...5] run tp @s ^ ^ ^.5
  # teleport to door

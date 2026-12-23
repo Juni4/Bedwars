@@ -76,4 +76,25 @@ function bedwars:rotary_items/api/register_all_teams {item:{maxUses:9999999,xp:0
         }}}}
 scoreboard players set tnt_rain_mod data 5
 
+
+# explosive sheep
+function bedwars:rotary_items/api/register_all_teams {item:{maxUses:9999999,xp:0,buy:{id:"minecraft:gold_ingot",count:4},\
+        sell:{ id:"minecraft:sheep_spawn_egg", count:1, components:{\
+            "max_stack_size": 16,\
+            "item_name":{"italic":false,"text":"Explosive Sheep"},\
+            "lore":[{"italic":false,"text":"Spawns a sheep that explodes after 6 seconds"}],\
+            "entity_data":{id:"minecraft:sheep",Tags:["explosive_sheep_init"]}\
+        }}}}
+
+
+# instant bed protection
+function bedwars:rotary_items/api/register_all_teams {item:{maxUses:9999999,xp:0,buy:{id:"minecraft:gold_ingot",count:2},\
+        sell:{ id:"minecraft:shulker_spawn_egg", count:1, components:{\
+            "max_stack_size": 1,\
+            "item_name":{"italic":false,"text":"Instant Bed Protection"},\
+            "lore":[{"italic":false,"text":"Instantly places a simple protection arround the bed"}],\
+            "entity_data":{id:"minecraft:marker",Tags:["instant_bed_protection"]}\
+        }}}}
+
+
 function bedwars:rotary_items/api/register_team_specific {function:"bedwars:rotary_items/default_items/team_specific"}

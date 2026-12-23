@@ -31,3 +31,7 @@ kill @a[x=-300,z=-300,y=0,dx=600,dy=64,dz=600,gamemode=!creative,gamemode=!spect
 function bedwars:game/spectator/trigger
 # show the spectating message
 function bedwars:game/spectator/show_message
+
+# reset milk & trap immunity
+scoreboard players set @a milk_drunk 0
+scoreboard players set @a trap_immunity 0

@@ -45,6 +45,12 @@ function bedwars:shop/anchor_shops {team:"lime"}
 function bedwars:shop/anchor_shops {team:"blue"}
 
 
+# milk
+scoreboard players remove @a[scores={trap_immunity=1..}] trap_immunity 1
+# set to 90 seconds * 20 tps
+execute as @a[scores={milk_drunk=1..}] run scoreboard players set @s trap_immunity 1800
+execute as @a[scores={milk_drunk=1..}] run scoreboard players set @s milk_drunk 0
+
 # effects
 effect give @a[nbt=!{foodLevel:20}] saturation 1 0 true
 

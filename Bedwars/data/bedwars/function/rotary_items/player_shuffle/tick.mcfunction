@@ -1,0 +1,2 @@
+execute as @e[type=snowball, nbt={Item:{components:{"minecraft:item_name":"Player Swap"}}}] at @s run function bedwars:rotary_items/player_shuffle/two_player_swap
+execute as @e[type=snowball, nbt={Item:{components:{"minecraft:item_name":"Player Shuffler"}}}] at @s run function bedwars:rotary_items/player_shuffle/all_player_swap

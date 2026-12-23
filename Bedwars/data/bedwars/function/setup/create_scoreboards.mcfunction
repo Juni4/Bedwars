@@ -14,6 +14,10 @@ scoreboard objectives add deathTimeInS dummy
 scoreboard objectives add damage_received minecraft.custom:minecraft.damage_taken
 scoreboard objectives add fall_distance minecraft.custom:minecraft.fall_one_cm
 
+# magic milk
+scoreboard objectives add trap_immunity dummy
+scoreboard objectives add milk_drunk minecraft.used:minecraft.milk_bucket
+
 # on leave
 scoreboard objectives add left_game minecraft.custom:minecraft.leave_game
 

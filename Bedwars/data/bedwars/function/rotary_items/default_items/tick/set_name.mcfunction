@@ -1,0 +1,2 @@
+execute store result storage bedwars:explosive_sheep time int .1 run scoreboard players get @s spawn_cooldown_display
+function bedwars:rotary_items/default_items/tick/set_name_macro with storage bedwars:explosive_sheep

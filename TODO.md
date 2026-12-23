@@ -79,6 +79,13 @@
 - [ ] balance healpool
 - ~~[ ] make blast resistance changes~~ (impossible)
 - [x] ability to not partake in a match at all and spectate from the beginning
+- [ ] stone sword for 10 iron
+
+- [x] (for traps) magic milk
+- [x] player shuffle (with someone from your own team?)
+- [x] explosive sheep
+- [x] instant bed protection. can be placed near a bed to cover it with basic protection
+- [ ] pet wolf
 
 
 # IDEAS
@@ -86,18 +93,14 @@
 ## Items
 - item that freezes projectiles
 - block zapper
-- (for traps) magic milk
-- player shuffle (with someone from your own team?)
 - player locator
 - bundles
 - rocket that launches you up
 - portable enderchest?
 - shulker box
 - flint and steel
-- instant bed protection. can be placed near a bed to cover it with basic protection
 - unignited tnt
 - bed mover. moves a bed up to 5 blocks. might have to be anounced globally and only be usable once per team.
-- explosive sheep
 
 ## Maps
 - Winter themed map (with mountains and valleys and a bunch of custom trees to make me suffer)

@@ -5,6 +5,7 @@
         "bedwars:shop_items/utilities/tick",
         "bedwars:shop_items/potions/invis",
         "bedwars:rotary_items/popup_tower_arrow/popup_tower_arrow_tick",
-        "bedwars:rotary_items/default_items/tick"
+        "bedwars:rotary_items/default_items/tick",
+        "bedwars:rotary_items/player_shuffle/tick"
     ]
 }
