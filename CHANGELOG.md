@@ -78,6 +78,7 @@ baseic game functionallity with one map, most items from the item shop, some upg
 - added a player shuffler to the rotating item shop
 - added an explosive sheep to the rotation item shop
 - added instant bed protection to the rotating item shop
+- added pet wolf to rotating item shop
 - increased rotating item slot count to 5
 - [EXTRAS] improved foxys bed breaking
 - [EXTRAS] made foxy sometimes have glowing eyes (this is not final)

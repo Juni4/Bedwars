@@ -1,3 +1,10 @@
+# hide death messages for a moment
+#:if version::isBelow("1.21.11")
+gamerule showDeathMessages false
+#:else
+#::line("gamerule show_death_messages false")
+#:endif
+
 # reset triggers
 scoreboard players set @a start 0
 scoreboard players set @a reset 0
@@ -46,3 +53,10 @@ function bedwars:setup/reset_attributes
 
 # call reset function triggers
 function #bedwars:on_reset
+
+# show deathe messages again
+#:if version::isBelow("1.21.11")
+gamerule showDeathMessages true
+#:else
+#::line("gamerule show_death_messages true")
+#:endif

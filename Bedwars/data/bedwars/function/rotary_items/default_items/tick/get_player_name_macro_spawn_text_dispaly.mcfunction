@@ -1,0 +1,1 @@
+$summon text_display ~ ~ ~ {Tags:["name_getter"],text:[{"selector":"@a[nbt={UUID:$(uuid)}]"}," <- name"]}

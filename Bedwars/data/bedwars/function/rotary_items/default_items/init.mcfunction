@@ -96,5 +96,14 @@ function bedwars:rotary_items/api/register_all_teams {item:{maxUses:9999999,xp:0
             "entity_data":{id:"minecraft:marker",Tags:["instant_bed_protection"]}\
         }}}}
 
+# pet wolf
+function bedwars:rotary_items/api/register_all_teams {item:{maxUses:9999999,xp:0,buy:{id:"minecraft:gold_ingot",count:24},\
+        sell:{ id:"minecraft:snowball", count:1, components:{\
+            "max_stack_size": 16,\
+            "item_model":"minecraft:wolf_spawn_egg",\
+            "item_name":"Pet Wolf",\
+            "lore":[{"italic":false,"text":"Spawns a wolf that protects you for 5 minutes"}],\
+        }}}}
+
 
 function bedwars:rotary_items/api/register_team_specific {function:"bedwars:rotary_items/default_items/team_specific"}

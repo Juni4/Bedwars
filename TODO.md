@@ -55,6 +55,7 @@
 - [x] armor is not refunded when already having one (iron armor gives infinit gold, diamond armor voids emeralds)
 - [x] Planetoid map: double shop villagers
 - [ ] Sunny meadows: issues with rotary item shop?
+- [ ] ^ same on skyblock? maybe general issue, not map dependant?
 - [x] Bed destoyed appears multiple times (multiple beds on planetoid)
 - [x] Statistics
 - [x] Shapes map has no bedrock under player spawn
@@ -85,7 +86,7 @@
 - [x] player shuffle (with someone from your own team?)
 - [x] explosive sheep
 - [x] instant bed protection. can be placed near a bed to cover it with basic protection
-- [ ] pet wolf
+- [x] pet wolf
 
 
 # IDEAS
